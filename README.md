@@ -1,5 +1,7 @@
 # Hero's Journey Writing
 
+English | [简体中文](README.zh-CN.md)
+
 An Agent Skill for outlining, drafting, and revising screenplays, fiction, speeches, and narrative proposals using Christopher Vogler's adaptation of the Hero's Journey. Use it to develop an entire work, shape one character's arc, or fix a turning point in a single scene. The twelve stages can be combined, omitted, or reordered to suit the story.
 
 ## Install from GitHub
