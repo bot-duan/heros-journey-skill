@@ -37,3 +37,23 @@ In a case study, describe the starting conditions, the intervention, and the evi
 **Diagnosis.** The announcement jumps from the absence to the move. The reader needs to see what the organizer learns, what makes the decision difficult, and who can now attend.
 
 **Local revision.** Let the organizer learn that the steps kept the attendee outside. Give her a choice between keeping a free booking and spending part of a limited budget on a room with a step-free entrance. At the next reading, show the attendee arriving. For nonfiction, verify the reason, budget tradeoff, and attendance before using those details.
+
+## The same structural gap across domains
+
+Each draft below announces a change without showing the decision that made it possible. Repair the gap using the evidence and form available.
+
+| Form | What the audience gets in the draft | Smallest useful change |
+| --- | --- | --- |
+| Fiction | A curator admits that she dated a photograph incorrectly, then opens the exhibition with a corrected label. | Let her find that the accession card has no date. Show her crossing out the year on the approved label and writing “Date unconfirmed” before visitors enter. The action shows her choosing to expose the uncertainty. |
+| Project retrospective | The museum moved to evidence-based labeling after one correction. The records show that a caption listed a year absent from the accession card and that the curator chose to require a source for each date on the next exhibit. | Put the discrepancy and the curator's decision next to each other. Describe the new requirement as a decision for the next exhibit and state any later results only if records establish them. |
+| Speech | A curator says staff now feel more comfortable with uncertainty. The speaker has the same two recorded facts as the retrospective. | Open with the gap between the printed year and the blank space on the accession card. Use the choice to require a source as the turn. End by asking listeners to check one date on their next label against its source. |
+
+## The same story at three scales
+
+**Premise.** A seed-library organizer used to fill drawers with familiar varieties. One gardener tells her their plot stays in shade and asks which seeds might work there. The organizer sets aside some drawer space for locally suggested options and writes the growing conditions on the labels.
+
+| Scale | What to keep | Why it fits |
+| --- | --- | --- |
+| Full story outline | Establish the familiar display. Let the gardener's question reveal a group the library overlooks. Show the organizer deciding which existing stock can give up drawer space. End with a visitor using the new labels to make a choice. | The outline has room for the old practice, the cost of the change, and the effect on someone else. |
+| Three-minute talk | Open on the gardener's question at the familiar display. Move straight to the choice to free drawer space and label the new stock. Ask listeners to check which growing conditions their own displays address. | The question conveys the routine and disrupts it in the same moment. The audience gets one action to take away. |
+| One-paragraph scene revision | If the draft jumps from the question to the decision, add one detail showing the organizer pulling out a drawer and finding every packet marked “Full sun.” Put the decision immediately after it. | One visible fact explains the choice. The setup and eventual payoff can stay in the surrounding work. |

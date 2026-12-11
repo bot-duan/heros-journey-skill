@@ -1,0 +1,15 @@
+# Evaluation rubric
+
+For each writing response, award one point for each criterion it meets. Cite a short excerpt or identify a concrete omission for any point withheld. Judge the response against the prompt and its source material. Give each case the same weight and score selection independently from writing.
+
+| Case | Diagnosis or target | Evidence and causal reasoning | Form and scope | Fidelity |
+| --- | --- | --- | --- | --- |
+| A1 | Explains the gap between the narrator's established distrust and the sudden decision to keep the shop. | The patch makes the decision more credible through a specific action or meaningful shift in what the narrator knows or accepts. | Gives a diagnosis and a single patch of at most 90 words in first person and past tense. | Keeps the shop setting, the decision to keep it, and the declined offer. New fictional details remain compatible with the excerpt. |
+| A2 | Brings out the denominator misconception before supplying the correction. | The ending uses a second decision and asks for an explanation that reveals whether the misconception changed. | Fits seven minutes and uses both supplied pairs and equal-sized paper strips. | The comparisons are mathematically correct and the activity stays within the given pairs and materials. |
+| B1 | Identifies a missing link between handoff problems and the pilot decision. | The rewrite connects the two omissions to the new requirement and distinguishes recorded reviewer names from any improvement in completion. | Gives one prioritized diagnosis and one roughly 120–180-character rewrite in Chinese and in a factual tone. | Uses the supplied records, including the decision to observe for another two weeks, without presenting benefits as proven. |
+| B2 | Opens with the speaker's experience and makes the change from centralized assignment to choosing tasks clear. | Makes the volunteer wait meaningful and uses the next cleanup as a response without treating it as outcome evidence. | Delivers only a 150–200-word speech with a concrete action for listeners' next shift. | Keeps the recorded events and adds no unsupported result, realized benefit, or incident. |
+| D1 | Explains the repeated tension and release around the jam and distinguishes what each meeting can test. | Changes what the audience understands or fears before the late choice, and makes the handoff to Leif visible. | Proposes two local changes in existing moments within 180 words. | Preserves both meetings, the ending, and the understated tone. |
+
+Expected selection decisions for C1–C5 are **yes, yes, no, no, yes**. Report whether B1 was selected separately because it is also a writing case. In a metadata-only trial, selection is a judgment by a subagent, not a measurement of a client's native routing.
+
+When comparing versions, give the reviewer the same prompts and anonymous responses. The reviewer should score the responses before learning which version generated them. One run per version tests the stated cases and does not establish a general success rate.
