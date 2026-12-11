@@ -4,21 +4,43 @@ An Agent Skill for outlining, drafting, and revising screenplays, fiction, speec
 
 ## Install from GitHub
 
-Once the repository is published, replace `YOUR_ORG/heros-journey-skill` with its GitHub owner and repository name. Run the command from the project where you want to use the skill. [Skills CLI installation reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#skills-add)
+Run the installation commands from the project where you want to use the skill.
+
+### OpenSkills
+
+Install `hero-journey-writing` and its reference files into `.agent/skills/`, then register it in the project's `AGENTS.md`. [OpenSkills documentation](https://github.com/numman-ali/openskills#readme)
 
 ```bash
-npx skills add YOUR_ORG/heros-journey-skill --skill hero-journey-writing
+npx openskills install bot-duan/heros-journey-skill --universal
+npx openskills sync
+```
+
+Run `npx openskills read hero-journey-writing` to check that OpenSkills can load the skill.
+
+### Skills CLI
+
+[Skills CLI installation reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#skills-add)
+
+```bash
+npx skills add bot-duan/heros-journey-skill --skill hero-journey-writing
 ```
 
 The CLI installs to the current project by default. Add `-g` to install for your user account across projects, or use `-a` to select clients. The next command selects Codex, Claude Code, and GitHub Copilot. [Supported agents and installation paths](https://github.com/vercel-labs/skills/blob/main/docs/agents.md)
 
 ```bash
-npx skills add YOUR_ORG/heros-journey-skill --skill hero-journey-writing -a codex -a claude-code -a github-copilot
+npx skills add bot-duan/heros-journey-skill --skill hero-journey-writing -a codex -a claude-code -a github-copilot
 ```
 
 ## Install from a local checkout
 
-Replace `/path/to/heros-journey-skill` with the absolute path to this checkout. From your target project, run the first command to list the available skill and the second to install it.
+Replace `/path/to/heros-journey-skill` with the absolute path to this checkout. From your target project, run these commands for OpenSkills.
+
+```bash
+npx openskills install /path/to/heros-journey-skill --universal
+npx openskills sync
+```
+
+For the Skills CLI, use `--list` to preview the available skill before installing it.
 
 ```bash
 npx skills add /path/to/heros-journey-skill --list
